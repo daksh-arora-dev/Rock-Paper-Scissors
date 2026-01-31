@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Brush Script MT', cursive;
+    color:white;
+}
+
+.body {
+    background-color: black;
+}
+p {
+    color: #e63946;
+    text-align: center;
+    margin-bottom: 2vh;
+}
+.header {
+    background-color: #e63946;
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    border-bottom-left-radius: 1%;
+    border-bottom-right-radius: 1%;
+}
+.choices {
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7vw;
+    margin-top: 5vh;
+}
+.choice {
+    height: 30vh;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    object-fit: cover;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.choice:hover {
+    border-radius: 10px;
+    transform: scale(1.05);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.choice:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 5px rgba(0,0,0,0.4) inset;
+}
+.MotaBhai {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10vw;
+    margin-top: 10vh;
+}
+.scoreNum {
+    font-size: 3rem;
+}
+.scorer {
+    color: white;
+}
+#userScore {
+    color: #1DB954;
+}
+.msgBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5vh;
+    font-size: 1.5rem;
+}
+.msgTxt {
+    background-color: #1DB954;
+    color: white;
+    padding: 2vh 4vh 2vh 4vh;
+    border-radius: 999px;
+    transition: 
+        background-color 0.5s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+.msgTxt:hover {
+    cursor: pointer;
+    background-color: #e63946; /* smooth red */
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(230, 57, 70, 0.6);
+}
+.msgTxt:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 5px rgba(0,0,0,0.4) inset;
+}
